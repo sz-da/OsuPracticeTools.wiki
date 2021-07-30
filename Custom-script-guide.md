@@ -3,7 +3,7 @@ You can place them in defaultscripts.txt but they will be overwritten if you red
 
 # Script Format #
 `hotkey: command -option value`  
-[Hotkey](#hotkey-format) | [Command](#command-format) | [Hotkey](#option--value-format)
+[Hotkey](#hotkey-format) | [Command](#command-format) | [Option & Value](#option--value-format)
 
 Each hotkey can have multiple commands. Separate commands with `|` e.g.  
 `0: create -r 1.1 | create -r 1.2`  
