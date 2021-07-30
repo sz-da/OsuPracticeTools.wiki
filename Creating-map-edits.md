@@ -1,5 +1,3 @@
-In order of complexity.
-
 ## Basic usage ##
 ### Simple default hotkeys ##
 Hotkey | What it does
