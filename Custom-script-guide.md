@@ -2,16 +2,20 @@
 You can place them in defaultscripts.txt but they will be overwritten if you redownload and replace all the files.
 
 # Script Format #
+`hotkey: command -option value`  
+[Hotkey](#hotkey-format) | [Command](#command-format) | [Hotkey](#option--value-format)
 
-`hotkey: command -option value`
-
-Each hotkey can have multiple commands. Separate commands with `|` or add a new line with the same key e.g.  
+Each hotkey can have multiple commands. Separate commands with `|` e.g.  
+`0: create -r 1.1 | create -r 1.2`  
+or add a new line with the same key e.g.  
 `0: create -r 1.1`  
 `0: create -r 1.2`  
 
 This will run both `create -r 1.1` and `create -r 1.2` when alt + 0 is pressed
 
 ## Hotkey Format ##
+__ALL HOTKEYS REQUIRE ALT TO BE PRESSED__  
+
 `modifierKey + key/key`
 
 You can use any keys from [here](https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?view=net-5.0) except for control, alt, and shift keys  
@@ -44,8 +48,8 @@ creatediffs|creates practice diffs
 set        |set the global options (only supports cs, ar, od, and rate currently)
 
 __WARNING:__  
-List of maps __won't__ be cleared until clearmaps is called or if `addmap` hasn't been called for over ~10 minutes  
-List of practice diffs will be cleared when map is changed or if `add` hasn't been called for over ~10 minutes
+List of maps __won't__ be cleared until clearmaps is called or if `addmap` or `createmaps` hasn't been called for over ~10 minutes  
+List of practice diffs will be cleared when map is changed or if `add` pr `creatediffs` hasn't been called for over ~10 minutes
 
 
 ## Option & Value Format ##
