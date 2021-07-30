@@ -1,3 +1,5 @@
+page wip
+
 ## Basic usage ##
 ### Simple default hotkeys ##
 Hotkey | What it does
@@ -10,19 +12,23 @@ Alt + 0| creates 4 maps 1.1x, 1.2x, 1.3x, and 1.4x
 Alt + G| create map with global options (read next part)
 
 ### Adjust global options ###
-There are 4 global options that are adjustable. CS, AR, OD, and speed rate.
+There are 5 global options that are adjustable. CS, AR, OD, HP, and speed rate.
 Key | Option
 -------|-
-Z| speed rate
-X| CS
-C| AR
-V| OD
+R| speed rate
+Z| CS
+X| AR
+C| OD
+V| HP
 
 `Alt + Key + Plus key` to increase the option  
 `Alt + Key + Minus key` to decrease the option  
 e.g. `Alt + Z + Plus` to increase the speed rate
 
 _Pressing shift will allow for finer adjustment._
+
+`Alt + Key + Backspace` to reset the option  
+`Alt + Z + X` to reset all global options  
 
 ## Creating multiple maps at the same time ##
 This works by adding maps to a list stored in memory.  
