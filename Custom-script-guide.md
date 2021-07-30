@@ -1,5 +1,6 @@
 ## _Place your custom scripts in scripts.txt file_ ##
-You can place them in defaultscripts.txt but they will be overwritten if you redownload and replace all the files.
+You can place them in defaultscripts.txt but they will be overwritten if you redownload and replace all the files.  
+[some examples](/ssz7-ch2/OsuPracticeTools/wiki/Custom-script-examples)
 
 # Script Format #
 `hotkey: command -option value`  
