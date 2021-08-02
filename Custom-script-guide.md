@@ -34,7 +34,7 @@ e.g. `s + S: creatediffs -spinner`
 
 There are currently 10 commands:
 
-Command    |Decription
+Command    |Description
 -----------|-
 create     |creates a map
 add        |adds a map (to list stored in memory)
@@ -60,20 +60,20 @@ There must be a space  between option and value
 
 _only these commands have options_ (`add`, `set`, `create`, `creatediffs`, `createmaps`)
 
-Option |Description
--------|-
+Option |Description|`example`
+-------|-----------|-
 g      | use global options
-r      | _(decimal) between 0.1 and 5_<br />changes the speed/rate of a map
-bpm    | _(decimal) bpm / original bpm is between 0.1 and 5_<br />changes the speed/rate of a map to specified bpm<br />overrides value from r
+r      | _(decimal) between 0.1 and 5_<br />changes the speed/rate of a map | `-r 1.1`
+bpm    | _(decimal) bpm / original bpm is between 0.1 and 5_<br />changes the speed/rate of a map to specified bpm<br />overrides value from r | `-bpm 200`
 pitch  | changes pitch with rate (nightcore / daycore)
 hr     | applies hr to map
-flip   | `h`<br />flips map vertically, horizontally if h is included
+flip   | `h`<br />flips map vertically, horizontally if h is included | `-flip h`
 rs     | removes spinners
-cs     | _(decimal) between 0 and 10_<br />changes circle size
-ar     | _(decimal) between 0 and 10_<br />changes approach rate
-od     | _(decimal) between 0 and 10_<br />changes overall difficulty
-hp     | _(decimal) between 0 and 10_<br />changes hp drain rate
-f      | _(text) text must be in quotes_ `"` _or_ `'`<br />changes the name format (more info in [Name Format](#name-format) section)
+cs     | _(decimal) between 0 and 10_<br />changes circle size | `-cs 3`
+ar     | _(decimal) between 0 and 10_<br />changes approach rate | `-ar 2`
+od     | _(decimal) between 0 and 10_<br />changes overall difficulty | `-od 8.8`
+hp     | _(decimal) between 0 and 10_<br />changes hp drain rate | `-hp 9.9`
+f      | _(text) text must be in quotes_ `"` _or_ `'`<br />changes the name format (more info in [Name Format](#name-format) section) | `-f "{v} {mc}x"`
 
 _Note:_  
 max and min can be added before cs, ar, or od to specifiy min and max limit  
@@ -83,14 +83,14 @@ HR is applied first, then rate change, then cs/ar/od/hp modifications
 
 __Options specific to `creatediffs`__
 
-Option |Description
--------|-
-i      | _(decimal) in seconds_<br />creates diffs at intervals of specified value
-order  | `time` _or_ `reverse`<br />specifies the index order, default is add order, time for order by time, reverse for order by time reversed
+Option |Description|`example`
+-------|-----------|-
+i      | _(decimal) # of hit objects_<br />creates diffs at intervals of specified value | `-i 30`
+order  | `time` _or_ `reverse`<br />specifies the index order, default is add order, time for order by time, reverse for order by time reversed | `-order time`
 next   | specifies when practice diff ends, default is map end, next is next diff
 spinner| use spinners for generating combo
-slider | _(integer) duration of slider_<br />use slider for generating combo
-gap    | _(integer)_<br />the duration between generated combo and start of practice diff
+slider | _(integer) duration of slider in milliseconds_<br />use slider for generating combo | `-slider 830`
+gap    | _(integer) in milliseconds_<br />the duration between generated combo and start of practice diff | `-gap 300`
 
 
 ## Name Format ##
