@@ -28,7 +28,7 @@ e.g. `Alt + Z + Plus` to increase the speed rate
 _Pressing shift will allow for finer adjustment._
 
 `Alt + Key + Backspace` to reset the option  
-`Alt + Z + X` to reset all global options  
+`Alt + Shift + Backspace` to reset all global options  
 
 ## Creating multiple maps at the same time ##
 This works by adding maps to a list stored in memory.  
