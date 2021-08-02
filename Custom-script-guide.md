@@ -58,7 +58,7 @@ List of practice diffs will be cleared when map is changed or if `add` or `creat
 A dash `-` is required before the option  
 There must be a space  between option and value
 
-_only there commands have options_ (`add`, `set`, `create`, `creatediffs`, `createmaps`)
+_only these commands have options_ (`add`, `set`, `create`, `creatediffs`, `createmaps`)
 
 Option |Description
 -------|-
