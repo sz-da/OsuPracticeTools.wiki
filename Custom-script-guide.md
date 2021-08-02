@@ -50,7 +50,7 @@ set        |set the global options (only supports cs, ar, od, and rate currently
 
 __WARNING:__  
 List of maps __won't__ be cleared until clearmaps is called or if `addmap` or `createmaps` hasn't been called for over ~10 minutes  
-List of practice diffs will be cleared when map is changed or if `add` pr `creatediffs` hasn't been called for over ~10 minutes
+List of practice diffs will be cleared when map is changed or if `add` or `creatediffs` hasn't been called for over ~10 minutes
 
 
 ## Option & Value Format ##
