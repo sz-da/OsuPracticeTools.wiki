@@ -4,4 +4,4 @@ Guide to using the program. Split into three parts:
 
 [Creating practice diffs](/ssz7-ch2/OsuPracticeTools/wiki/Creating-practice-diffs)  
 
-[Custom-script-guide](/ssz7-ch2/OsuPracticeTools/wiki/Custom-script-guide) (for more advanced customization)
+[Custom script guide](/ssz7-ch2/OsuPracticeTools/wiki/Custom-script-guide) (for more advanced customization)
