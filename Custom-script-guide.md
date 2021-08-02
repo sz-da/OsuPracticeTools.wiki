@@ -46,7 +46,7 @@ enddiff    |sets the end time for the last added practice diff
 deldiff    |remove last added practice diff
 cleardiffs |clears practice diffs
 creatediffs|creates practice diffs
-set        |set the global options (only supports cs, ar, od, and rate currently)
+set        |set the global options (only supports cs, ar, od, hp, and rate currently)
 
 __WARNING:__  
 List of maps __won't__ be cleared until clearmaps is called or if `addmap` or `createmaps` hasn't been called for over ~10 minutes  
