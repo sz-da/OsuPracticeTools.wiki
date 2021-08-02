@@ -26,7 +26,7 @@ To use multiple keys, separate each key with `/`
 e.g. `A/1: createmaps -r 1.1`  
 _Note: the order does matter_ `A/1` != `1/A`
 
-You can also add c or s before key to require ctrl or shift key to also be pressed down in addition to alt  
+You can also add c or s before key to require ctrl and/or shift key to also be pressed down in addition to alt  
 e.g. `s + S: creatediffs -spinner`
 
 
