@@ -85,9 +85,9 @@ __Options specific to `creatediffs`__
 
 Option |Description|`example`
 -------|-----------|-
-i      | _(decimal) # of hit objects_<br />creates diffs at intervals of specified value | `-i 30`
+i      | _(decimal) # of hit objects_<br />creates diffs at intervals of specified value<br />add `m` at end of number to specify measures | `-i 16m`
 order  | `time` _or_ `rev`<br />specifies the index order<br />default is add order, time for order by time, rev for order by time reversed | `-order time`
-next   | specifies when practice diff ends, default is map end, next is next diff
+next   | _(integer) how far to extend each diff_<br />specifies when practice diff ends<br />each diff's end time will be set to the next x diff's start time<br />e.g. the example on right, each diff will include itself, the next diff, and the next next diff  | `-next 3`
 spinner| use spinners for generating combo
 slider | _(integer) duration of slider in milliseconds_<br />use slider for generating combo | `-slider 830`
 gap    | _(integer) in milliseconds_<br />the duration between generated combo and start of practice diff | `-gap 300`
