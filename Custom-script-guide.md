@@ -85,7 +85,7 @@ __Options specific to `creatediffs`__
 
 Option |Description|`example`
 -------|-----------|-
-i      | _(decimal) # of hit objects_<br />creates diffs at intervals of specified value<br />add `m` at end of number to specify measures | `-i 16m`
+i      | _(decimal) # of hit objects/measures_<br />creates diffs at intervals of specified value<br />add `m` at end of number to specify measures | `-i 16m`
 order  | `time` _or_ `rev`<br />specifies the index order<br />default is add order, time for order by time, rev for order by time reversed | `-order time`
 next   | _(integer) how far to extend each diff_<br />specifies when practice diff ends<br />each diff's end time will be extended by x diffs<br />e.g. the example on right, each diff will include itself, the next diff, and the next next diff  | `-next 2`
 spinner| use spinners for generating combo
@@ -111,6 +111,7 @@ CS     | circle size                 | ` CS4`
 AR     | approach rate               | ` AR9.1`
 OD     | overall difficulty          | ` OD7`
 HP     | hp drain rate               | ` HP8.8`
+HR     | hard rock                   | ` HR`
 
 __Specific to `creatediffs`__  
 
