@@ -9,9 +9,9 @@ s + H: create -r 1.33
 ``` 
 creates a 1.33x sped up edit of map when Alt + Shift + H is pressed
 ```
-s + I: creatediffs -i 20 -spinner -next
+s + I: creatediffs -i x4m -spinner -next
 ```
-creates diffs every 20 hit objects, adds spinners in front for combo, and ends the diff at the next diff when Alt + Shift + I is pressed
+creates diffs every 4 * meter measures (16 for 4/4, 12 for 3/4 etc.), adds spinners in front for combo, and ends the diff at the next diff when Alt + Shift + I is pressed
 ```
 c + 0: createmaps -g -cs 0
 ```
