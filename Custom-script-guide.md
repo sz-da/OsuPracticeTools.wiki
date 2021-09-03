@@ -111,7 +111,6 @@ CS     | circle size                 | ` CS4`
 AR     | approach rate               | ` AR9.1`
 OD     | overall difficulty          | ` OD7`
 HP     | hp drain rate               | ` HP8.8`
-HR     | hard rock                   | ` HR`
 
 __Specific to `creatediffs`__  
 
