@@ -13,8 +13,9 @@ Alt + G| create map with global options (read next part)
 
 ### Adjust global options ###
 There are 5 global options that are adjustable. CS, AR, OD, HP, and speed rate.
+
 Key | Option
--------|-
+----|-
 R| speed rate
 Z| CS
 X| AR
@@ -23,7 +24,7 @@ V| HP
 
 `Alt + Key + Plus key` to increase the option  
 `Alt + Key + Minus key` to decrease the option  
-e.g. `Alt + Z + Plus` to increase the speed rate
+e.g. `Alt + R + Plus` to increase the speed rate
 
 _Pressing shift will allow for finer adjustment._
 
@@ -33,6 +34,7 @@ _Pressing shift will allow for finer adjustment._
 ## Creating multiple maps at the same time ##
 This works by adding maps to a list stored in memory.  
 Then when the hotkey is pressed, a map will be generated for every map in the list.
+
 Hotkey | What it does
 -------|-
 Alt + A| add a map to the map list
