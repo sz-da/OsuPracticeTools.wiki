@@ -32,21 +32,25 @@ e.g. `s + S: creatediffs -spinner`
 
 ## Command Format ##
 
-There are currently 10 commands:
+There are currently 14 commands:
 
-Command    |Description
------------|-
-create     |creates a map
-add        |adds a map (to list stored in memory)
-del        |removes current map in osu from map list <br />(or last added map if current map isn't in list)
-clearmaps  |clears maps
-createmaps |creates maps
-adddiff    |adds a practice diff (to list stored in memory)
-enddiff    |sets the end time for the last added practice diff
-deldiff    |remove last added practice diff
-cleardiffs |clears practice diffs
-creatediffs|creates practice diffs
-set        |set the global options (only supports cs, ar, od, hp, and rate currently)
+Command      |Description
+-------------|-
+create       |creates a map
+add          |adds a map (to list stored in memory)
+del          |removes current map in osu from map list <br />(or last added map if current map isn't in list)
+clearmaps    |clears maps
+createmaps   |creates maps
+adddiff      |adds a practice diff (to list stored in memory)
+enddiff      |sets the end time for the last added practice diff
+updatediff   |modifies start time of current practice diff in game
+updatediffend|modifies end time of current practice diff in game
+deldiff      |remove last added practice diff
+cleardiffs   |clears practice diffs
+creatediffs  |creates practice diffs
+set          |set the global options (only supports cs, ar, od, hp, and rate currently)
+reload       |reloads scripts from files
+
 
 __WARNING:__  
 List of maps __won't__ be cleared until clearmaps is called or if `addmap` or `createmaps` hasn't been called for over ~10 minutes  
@@ -74,6 +78,7 @@ ar     | _(decimal) between 0 and 10_<br />changes approach rate | `-ar 2`
 od     | _(decimal) between 0 and 10_<br />changes overall difficulty | `-od 8.8`
 hp     | _(decimal) between 0 and 10_<br />changes hp drain rate | `-hp 9.9`
 f      | _(text) text must be in quotes_ `"` _or_ `'`<br />changes the name format (more info in [Name Format](#name-format) section) | `-f "{v} {mc}x"`
+fauto  | _(text) text must be in quotes_ `"` _or_ `'`<br />add on to the auto name format | `-fauto "{mc}x"`
 
 _Note:_  
 max and min can be added before cs, ar, or od to specifiy min and max limit  
@@ -86,11 +91,15 @@ __Options specific to `creatediffs`__
 Option |Description|`example`
 -------|-----------|-
 i      | _(decimal) # of hit objects/measures_<br />creates diffs at intervals of specified value<br />add `m` at end of number to specify measures | `-i 16m`
+c      | _(integer) how much combo<br />override the default combo amount | `-c 100`
 order  | `time` _or_ `rev`<br />specifies the index order<br />default is add order, time for order by time, rev for order by time reversed | `-order time`
 next   | _(integer) how far to extend each diff_<br />specifies when practice diff ends<br />each diff's end time will be extended by x diffs<br />e.g. the example on right, each diff will include itself, the next diff, and the next next diff  | `-next 2`
 spinner| use spinners for generating combo
 slider | _(integer) duration of slider in milliseconds_<br />use slider for generating combo | `-slider 830`
 gap    | _(integer) in milliseconds_<br />the duration between generated combo and start of practice diff | `-gap 300`
+b      | _(text) text must be in quotes_ `"` _or_ `'`<br />load from bookmark diff with specified name | `-b "(Split)"`
+save   | _(text) text must be in quotes_ `"` _or_ `'`<br />save times to bookmark diff with specified name | `-save "(Split)"`
+cc     | _(integer) number of skin colors_<br />use circles to adjust combo colors | `-cc 4`
 
 
 ## Name Format ##
@@ -111,12 +120,16 @@ CS     | circle size                 | ` CS4`
 AR     | approach rate               | ` AR9.1`
 OD     | overall difficulty          | ` OD7`
 HP     | hp drain rate               | ` HP8.8`
+HR     | hard rock                   | ` HR`
+FLIP   | flip direction              | ` FlipH`
+RS     | remove spinners             | ` No Spinners`
 
 __Specific to `creatediffs`__  
 
 Keyword|Description
 -------|-
 i      | index of diff in the list
+ai     | auto index
 n      | total diffs
 s      | start time
 e      | end time
